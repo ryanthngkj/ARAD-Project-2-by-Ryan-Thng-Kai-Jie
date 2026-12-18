@@ -15,7 +15,7 @@ public class Buttonscript : MonoBehaviour
 
     public void ClickLiftLobby()
     {
-        text.text = "The lift lobby is located after Pixel Garden X! It has hedges, chairs and tables outside of it";
+        text.text = "The lift lobby is located after Pixel Garden X! It has hedges, chairs and tables outside of it. It is where our lecture theatres and classrooms are!";
     }
 
     public void ClickGardenX()
